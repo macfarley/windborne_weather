@@ -1,0 +1,3 @@
+# Specifies the Ruby version for this project (used by rbenv, rvm, etc.).
+# Ensures consistent Ruby version across development environments.
+ruby-3.2.3

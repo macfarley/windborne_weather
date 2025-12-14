@@ -1,0 +1,14 @@
+# Dependabot configuration: Automates dependency updates for gems and GitHub Actions.
+# Placed in .github/ for GitHub to manage automatically.
+version: 2
+updates:
+- package-ecosystem: bundler
+  directory: "/"
+  schedule:
+    interval: weekly
+  open-pull-requests-limit: 10
+- package-ecosystem: github-actions
+  directory: "/"
+  schedule:
+    interval: weekly
+  open-pull-requests-limit: 10
